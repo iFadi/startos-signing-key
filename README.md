@@ -18,7 +18,6 @@ MCowBQYDK2VwAyEAhR76mkHZOw7i1KYlHyvE7px3cdrMCByRslFIJSPaDis=
 
 ## Packages signed with it
 
-- [pyblock-blake2b-supplier](https://github.com/iFadi/pyblock-blake2b-supplier)
 - Tang key server (`tang`), and further packages as they are published
 
 Each package repo carries the same `signing-key.pem` and fingerprint. If a copy anywhere differs
