@@ -1,0 +1,51 @@
+# StartOS package signing key — Fadi Asbih
+
+Every StartOS package (`.s9pk`) I publish is signed with this one Ed25519 key. Use this page to
+check that a package, or a key a registry offers you, is really mine.
+
+| | |
+|---|---|
+| Public key | [`signing-key.pem`](signing-key.pem) |
+| Fingerprint | `SHA256:YuMTiezqh6RusKEu0NorSWgUjBbDbOlHuWBnhmcsaN8` |
+| Type | Ed25519, PEM |
+| In use since | 2026-09-08 |
+
+```
+-----BEGIN PUBLIC KEY-----
+MCowBQYDK2VwAyEAhR76mkHZOw7i1KYlHyvE7px3cdrMCByRslFIJSPaDis=
+-----END PUBLIC KEY-----
+```
+
+## Packages signed with it
+
+- [pyblock-blake2b-supplier](https://github.com/iFadi/pyblock-blake2b-supplier)
+- Tang key server (`tang`), and further packages as they are published
+
+Each package repo carries the same `signing-key.pem` and fingerprint. If a copy anywhere differs
+from this page, do not trust it.
+
+## Trust it on your StartOS server
+
+1. Open **System → Trusted Keys → Add key**.
+2. Paste the public key above and give it a label, e.g. `Fadi Asbih packages`.
+3. Open **⋮ → View details** on the new row and check the fingerprint matches the one above.
+
+A new key is trusted for **service packages only**. Leave **StartOS updates** off: StartOS
+updates come from Start9, never from me.
+
+When StartOS shows an unknown signer on one of my packages, compare the fingerprint it shows with
+the one above before you install.
+
+## Check the fingerprint yourself
+
+```sh
+openssl pkey -pubin -in signing-key.pem -outform DER | openssl dgst -sha256 -binary | base64 | tr -d '='
+```
+
+Prints `YuMTiezqh6RusKEu0NorSWgUjBbDbOlHuWBnhmcsaN8`.
+
+## If the key changes
+
+A new key would be announced here, with the date from which it signs and, if the old key was
+compromised, a clear note that it is revoked. Until then, treat a package signed by any other
+key as not mine.
