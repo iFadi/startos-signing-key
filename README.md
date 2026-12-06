@@ -18,7 +18,8 @@ MCowBQYDK2VwAyEAhR76mkHZOw7i1KYlHyvE7px3cdrMCByRslFIJSPaDis=
 
 ## Packages signed with it
 
-- Tang key server (`tang`), and further packages as they are published
+- [Tang key server](https://github.com/iFadi/tang-startos) (`tang`), from 15.0.0:3
+- Further packages as they are published
 
 Each package repo carries the same `signing-key.pem` and fingerprint. If a copy anywhere differs
 from this page, do not trust it.
