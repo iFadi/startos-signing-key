@@ -26,9 +26,14 @@ MCowBQYDK2VwAyEAhR76mkHZOw7i1KYlHyvE7px3cdrMCByRslFIJSPaDis=
 
 ## My registry
 
-All of these packages are in my StartOS registry, `https://start9.asbih.com`. Add it on your
+<img src="registry/icon.png" alt="iFadi registry icon" width="96" align="right">
+
+All of these packages are in my StartOS registry, **iFadi**, at `https://start9.asbih.com`. Add it on your
 server under **System → Registries → Add registry**. The registry offers this key for trust; the
 key it offers must have the fingerprint above.
+
+The registry shows the icon on the right: a galleon with a skull over crossed keys. The source is in
+[`registry/`](registry/) as SVG and PNG.
 
 Each package repo carries the same `signing-key.pem` and fingerprint. If a copy anywhere differs
 from this page, do not trust it.
