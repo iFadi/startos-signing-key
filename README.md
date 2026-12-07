@@ -20,8 +20,9 @@ MCowBQYDK2VwAyEAhR76mkHZOw7i1KYlHyvE7px3cdrMCByRslFIJSPaDis=
 
 - [Tang key server](https://github.com/iFadi/tang-startos) (`tang`), from 15.0.0:3
 - [PyBLOCK BLAKE2b Supplier](https://github.com/iFadi/pyblock-blake2b-supplier)
-  (`pyblock-blake2b-supplier`), from 1.0.0:16. Earlier releases were signed with an older key
-  that is no longer used.
+  (`pyblock-blake2b-supplier`), 1.0.0:16 only. Earlier releases were signed with an older key
+  that is no longer used. The package was retired in December 2026; there will be no further
+  releases.
 - Further packages as they are published
 
 ## My registry
