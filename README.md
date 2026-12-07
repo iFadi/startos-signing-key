@@ -19,7 +19,16 @@ MCowBQYDK2VwAyEAhR76mkHZOw7i1KYlHyvE7px3cdrMCByRslFIJSPaDis=
 ## Packages signed with it
 
 - [Tang key server](https://github.com/iFadi/tang-startos) (`tang`), from 15.0.0:3
+- [PyBLOCK BLAKE2b Supplier](https://github.com/iFadi/pyblock-blake2b-supplier)
+  (`pyblock-blake2b-supplier`), from 1.0.0:16. Earlier releases were signed with an older key
+  that is no longer used.
 - Further packages as they are published
+
+## My registry
+
+All of these packages are in my StartOS registry, `https://start9.asbih.com`. Add it on your
+server under **System → Registries → Add registry**. The registry offers this key for trust; the
+key it offers must have the fingerprint above.
 
 Each package repo carries the same `signing-key.pem` and fingerprint. If a copy anywhere differs
 from this page, do not trust it.
